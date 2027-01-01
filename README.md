@@ -2,11 +2,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=7c3aed&height=220&section=header&text=Hi%2C%20I'm%20Senri&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-stack%20developer%20%40%20Protonoro&descSize=18&descAlignY=58&descAlign=55" width="100%" alt="Header banner" />
 
-<a href="https://davitushka.github.io/"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=520&lines=Rust+parsers+%26+real-time+pipelines;React+SOC+portals;.NET+services+%40+Protonoro;ClickHouse+%C2%B7+Kafka+%C2%B7+Grafana" alt="What I build" /></a>
+<a href="https://davitushka.github.io/"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=560&lines=Rust+parsers+%26+real-time+pipelines;thread-sync%3A+Rust+SIEM+core;Kafka+%C2%B7+ClickHouse+%C2%B7+Grafana;%D0%A5%D0%B0%D1%80%D1%83%3A+memory%2C+soul+%26+autonomous+life" alt="What I build" /></a>
 
 <br>
 
-<a href="https://davitushka.github.io/"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20Live%20Portfolio-davitushka.github.io-7c3aed?style=for-the-badge&labelColor=000000" alt="Live Portfolio" /></a>
+<a href="https://davitushka.github.io/"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20Live%20Portfolio-first%20commit%3A%20%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F%20Neko-7c3aed?style=for-the-badge&labelColor=000000" alt="Live Portfolio — first commit: история Neko" /></a>
 <a href="https://github.com/Davitushka/thread-sync"><img src="https://img.shields.io/badge/SIEM-thread--sync-22d3ee?style=for-the-badge&labelColor=000000&logo=rust" alt="thread-sync SIEM" /></a>
 
 <br>
@@ -21,11 +21,11 @@
 
 👋 I'm **Senri** — full-stack developer at **[Protonoro](https://protonoro.com/)** (he/him).
 
-🔭 I build **web platforms**, **real-time systems**, and **observability** tooling.
+🔭 I build **real-time & security systems** — and characters that remember.
 
-🚀 Focus: **Rust** parsers · **React** portals · **.NET** services · **ClickHouse** / **Kafka** data planes.
+🚀 Focus: **Rust** parsers · **.NET** services · **React** portals · **Kafka** / **ClickHouse** data planes.
 
-🧪 **[Live portfolio](https://davitushka.github.io/)** — RU/EN site with an interactive SIEM pipeline map and a live log parser demo ([`#playground`](https://davitushka.github.io/#playground)).
+📖 **[Live portfolio](https://davitushka.github.io/)** — rebuilt as **«first commit»**: an interactive story of my path, from the first lost line of code in 2015 to SIEM, cryptography and **Хару**. Jump in: [`#systems`](https://davitushka.github.io/#systems) · [`#vault`](https://davitushka.github.io/#vault) · [`#haru`](https://davitushka.github.io/#haru).
 
 <details>
 <summary><b>🇷🇺 Обо мне (RU)</b></summary>
@@ -34,21 +34,23 @@
 
 👋 Я **Senri** — full-stack разработчик в **[Protonoro](https://protonoro.com/)**.
 
-🔭 Делаю веб-платформы, real-time системы и observability-инструменты.
+🔭 Делаю real-time системы, security-инструменты и персонажей, которые помнят.
 
-🚀 Стек: **Rust** · **React** · **.NET** · **ClickHouse** / **Kafka**.
+🚀 Стек: **Rust** · **.NET** · **React** · **Kafka** / **ClickHouse**.
 
-🔨 **[thread-sync](https://github.com/Davitushka/thread-sync)** — моя open-source SIEM: Rust-парсер, React SOC-портал, ClickHouse, Kafka, Grafana.
+📖 **[Портфолио](https://davitushka.github.io/)** — «first commit: история Neko»: интерактивная история от первой строки кода в 2015 до больших систем и Хару. Без фреймворков, сборщика и внешних CDN.
+
+🔨 **[thread-sync](https://github.com/Davitushka/thread-sync)** — SIEM-Lite: Rust-парсер, React SOC-портал, ClickHouse, Kafka, Grafana.
+
+🤖 **[tg-company-share](https://github.com/Davitushka/tg-company-share)** — публичный срез **Хару**: Telegram + LLM персонаж со sliced soul и sliced memory.
 
 ⏱ **[Protonoro Timer](https://protonoro.com/)** — таймер продуктивности (коммерческий, исходники закрыты).
-
-🧪 **[Портфолио](https://davitushka.github.io/)** — RU/EN, интерактивная карта SIEM-пайплайна и live-демо парсера логов.
 
 </details>
 
 ---
 
-> Sections below work like tabs — click to expand. Full experience: **[live portfolio](https://davitushka.github.io/)** (RU/EN switcher on site).
+> Sections below work like tabs — click to expand. Full experience: **[live portfolio](https://davitushka.github.io/)** — «first commit: история Neko».
 
 <details open>
 <summary><b>🛠 Technology stack</b></summary>
@@ -57,7 +59,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=rust,typescript,react,dotnet,python,kotlin,docker,kubernetes,postgres,redis,kafka,grafana,prometheus,bash,powershell,vite,tauri&perline=8" alt="Tech stack icons" />
+<img src="https://skillicons.dev/icons?i=rust,cpp,typescript,react,dotnet,python,docker,kubernetes,postgres,redis,kafka,grafana,prometheus,bash,powershell,vite,tauri&perline=8" alt="Tech stack icons" />
 
 </div>
 
@@ -75,16 +77,24 @@ SIEM built from scratch: Rust parser, React SOC portal, ClickHouse, Kafka, Grafa
 - **Scale & SLA:** 10k → 50k EPS without a rewrite · critical alerts ≤ 30s · parse &lt;5ms p99 — load harness in [`stress/`](https://github.com/Davitushka/thread-sync/tree/master/stress), Rust benches in [`rust-parser/benches/`](https://github.com/Davitushka/thread-sync/tree/master/rust-parser/benches), architecture in [`docs/ARCHITECTURE.md`](https://github.com/Davitushka/thread-sync/blob/master/docs/ARCHITECTURE.md).
 - **Core code:** [`rust-parser/src/`](https://github.com/Davitushka/thread-sync/tree/master/rust-parser/src) (format detection, normalization, enrichment, PII redaction) · [`detection-engine-rs/src/engine.rs`](https://github.com/Davitushka/thread-sync/blob/master/detection-engine-rs/src/engine.rs) (correlation + Sigma rules) · [`siem-portal/`](https://github.com/Davitushka/thread-sync/tree/master/siem-portal) (analyst UI + BFF).
 - **Run locally:** `docker compose -f deploy/docker/docker-compose.yml up -d --build`, then `curl -s http://localhost:7000/health` — full setup in [`docs/RUNBOOK.md`](https://github.com/Davitushka/thread-sync/blob/master/docs/RUNBOOK.md).
-- **Portfolio:** click a card → **tabbed code preview** (`detect_format`, `parse`, `handle_parse`); About tab → **interactive pipeline map** (click nodes to see what each layer does).
+- **In the portfolio story:** chapter [`#systems`](https://davitushka.github.io/#systems) — from "one function" thinking to "a living system".
+
+#### QuanthomVault — security prototype
+
+Encrypted-container prototype split into explicit trust boundaries: **C#** interface (WPF · MVVM · Dokan) → **C++** engine (containers · crypto · FFI) → **Rust** enclave (X25519 + ML-KEM-1024 · zeroize). The first working contour — virtual disk plus end-to-end test — was built in a single day.
+
+- **In the portfolio story:** chapter [`#vault`](https://davitushka.github.io/#vault) with the first-day commit timeline.
+
+#### Хару — the project that didn't end
+
+Telegram + LLM character that grew from messages and simple memory into **memory → soul → life → body**: engrams & LTM with night consolidation, drives & willpower, schedule and needs between messages, and an isolated virtual room with vision and her own actions.
+
+- **Public slice:** [tg-company-share](https://github.com/Davitushka/tg-company-share) — sliced soul + memory (Bun / TypeScript).
+- **In the portfolio story:** chapter [`#haru`](https://davitushka.github.io/#haru) — the release timeline v1.0.0 → v1.3.0 → now.
 
 #### Protonoro Timer
 
 Full-stack productivity app at **[Protonoro](https://protonoro.com/)** — commercial, source is private.
-
-#### Other public projects
-
-- **[planer-android](https://github.com/Davitushka/planer-android)** — Kotlin task & notes planner for Android.
-- **[tg-company-share](https://github.com/Davitushka/tg-company-share)** — minimal Telegram + LLM character with sliced soul and memory (demo share).
 
 <br>
 
