@@ -1,102 +1,50 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7c3aed&height=220&section=header&text=Hi%2C%20I'm%20Senri&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-stack%20developer%20%40%20Protonoro&descSize=18&descAlignY=58&descAlign=55" width="100%" alt="Header banner" />
+<img src="assets/banner.svg" alt="boot: memory://first-commit — найдено начало истории" width="100%" />
 
-<a href="https://davitushka.github.io/"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=560&lines=Rust+parsers+%26+real-time+pipelines;thread-sync%3A+Rust+SIEM+core;Kafka+%C2%B7+ClickHouse+%C2%B7+Grafana;%D0%A5%D0%B0%D1%80%D1%83%3A+memory%2C+soul+%26+autonomous+life" alt="What I build" /></a>
+<a href="https://davitushka.github.io/"><img src="https://readme-typing-svg.demolab.com/?lines=%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B9%20%D1%8F%D0%B7%D1%8B%D0%BA%3A%20lost%3Bthread-sync%20%C2%B7%20SIEM%20core%20%C2%B7%20Rust%3BQuanthomVault%20%C2%B7%20C%23%20%C2%B7%20C%2B%2B%20%C2%B7%20Rust%3B%D0%A5%D0%B0%D1%80%D1%83%20%C2%B7%20memory%20%C2%B7%20soul%20%C2%B7%20life%3Breason%3A%20%D0%BC%D0%BD%D0%B5%20%D0%B1%D1%8B%D0%BB%D0%BE%20%D1%81%D0%BA%D1%83%D1%87%D0%BD%D0%BE%3Bnow%3A%20%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D1%8E%20%D0%BC%D0%B8%D1%80%D1%8B%2C%20%D0%B2%20%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D1%8B%D1%85%20%D0%BA%D1%82%D0%BE-%D1%82%D0%BE%20%D0%BC%D0%BE%D0%B6%D0%B5%D1%82%20%D0%B6%D0%B8%D1%82%D1%8C&font=JetBrains+Mono&weight=600&size=20&pause=1200&color=A7FF83&center=true&vCenter=true&width=680&height=50" alt="первый язык: lost · thread-sync · QuanthomVault · Хару · reason: мне было скучно · now: создаю миры, в которых кто-то может жить" /></a>
 
-<br>
-
-<a href="https://davitushka.github.io/"><img src="https://img.shields.io/badge/%F0%9F%93%96%20first%20commit-%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F%20Neko-7c3aed?style=for-the-badge&labelColor=000000" alt="first commit: история Neko" /></a>
-<a href="https://github.com/Davitushka/thread-sync"><img src="https://img.shields.io/badge/SIEM-thread--sync-22d3ee?style=for-the-badge&labelColor=000000&logo=rust" alt="thread-sync SIEM" /></a>
-
-<br>
-
-<a href="https://github.com/Davitushka?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FDavitushka&query=%24.public_repos&label=Public%20repos&color=7c3aed&style=for-the-badge&logo=github" alt="Public repos" /></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Davitushka/Davitushka/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Davitushka/Davitushka/output/snake.svg" alt="Змея ест мою историю коммитов / snake eating my commit history" width="100%" />
+</picture>
 
 </div>
 
----
+## 00 · boot / загрузка
 
-### About me
+**author: Neko** · `reason: мне было скучно` · `status: in progress_`
 
-👋 I'm **Senri** — full-stack developer at **[Protonoro](https://protonoro.com/)** (he/him).
+I started writing code because I was bored. Since then — parsers, queues, cryptography and one character who refuses to end.
 
-🔭 I build **real-time & security systems** — and characters that remember.
+🇷🇺 *Я начал писать код, потому что мне было скучно. С тех пор — парсеры, очереди, криптография и один персонаж, который отказывается заканчиваться.*
 
-🚀 Focus: **Rust** parsers · **.NET** services · **React** portals · **Kafka** / **ClickHouse** data planes.
-
-📖 **[first commit: история Neko](https://davitushka.github.io/)** — my site is now an interactive story, not a portfolio: from the first lost line of code in 2015 to SIEM, cryptography and **Хару**. Jump in: [`#systems`](https://davitushka.github.io/#systems) · [`#vault`](https://davitushka.github.io/#vault) · [`#haru`](https://davitushka.github.io/#haru).
-
-<details>
-<summary><b>🇷🇺 Обо мне (RU)</b></summary>
-
-<br>
-
-👋 Я **Senri** — full-stack разработчик в **[Protonoro](https://protonoro.com/)**.
-
-🔭 Делаю real-time системы, security-инструменты и персонажей, которые помнят.
-
-🚀 Стек: **Rust** · **.NET** · **React** · **Kafka** / **ClickHouse**.
-
-📖 **[first commit: история Neko](https://davitushka.github.io/)** — интерактивная история: от первой строки кода в 2015 до больших систем и Хару. Без фреймворков, сборщика и внешних CDN.
-
-🔨 **[thread-sync](https://github.com/Davitushka/thread-sync)** — SIEM-Lite: Rust-парсер, React SOC-портал, ClickHouse, Kafka, Grafana.
-
-🤖 **[tg-company-share](https://github.com/Davitushka/tg-company-share)** — публичный срез **Хару**: Telegram + LLM персонаж со sliced soul и sliced memory.
-
-⏱ **[Protonoro Timer](https://protonoro.com/)** — таймер продуктивности (коммерческий, исходники закрыты).
-
-</details>
+> 📖 **[first commit: история Neko](https://davitushka.github.io/)** — the whole story, from the first lost line (2015) to now / вся история — от первой потерянной строки до сегодня. Jump in: [`#systems`](https://davitushka.github.io/#systems) · [`#vault`](https://davitushka.github.io/#vault) · [`#haru`](https://davitushka.github.io/#haru)
 
 ---
 
-> Sections below work like tabs — click to expand. Full experience: **[first commit: история Neko](https://davitushka.github.io/)**.
+## 01 · Хару / the project that didn't end
 
-<details open>
-<summary><b>🛠 Technology stack</b></summary>
+Haru started as a Telegram character with simple memory. Now she has soul, drives, a daily schedule, vision and her own virtual room. My favourite project.
 
-<br>
+🇷🇺 *Хару началась как персонаж Telegram с простой памятью. Теперь у неё есть soul, желания, распорядок дня, зрение и собственная комната. Мой любимый проект.*
 
-<div align="center">
+- **memory** — engrams · LTM · night consolidation / память: engrams · LTM · ночная консолидация
+- **soul** — drives · willpower · mood / драйвы · воля · настроение
+- **life** — schedule · needs · events between messages / распорядок · потребности · события между сообщениями
+- **body** — virtual room · vision · own actions / виртуальная комната · зрение · собственные действия
 
-<img src="https://skillicons.dev/icons?i=rust,cpp,typescript,react,dotnet,python,docker,kubernetes,postgres,redis,kafka,grafana,prometheus,bash,powershell,vite,tauri&perline=8" alt="Tech stack icons" />
+🤖 Public slice: **[tg-company-share](https://github.com/Davitushka/tg-company-share)** — sliced soul + memory. Story chapter: [`#haru`](https://davitushka.github.io/#haru) — releases v1.0.0 → v1.3.0 → now.
 
-</div>
+## 02 · большие системы / big systems
 
-</details>
+**[thread-sync](https://github.com/Davitushka/thread-sync)** — SIEM-Lite built from scratch.
 
-<details>
-<summary><b>🚀 Projects and architecture</b></summary>
+- **Scale:** 10k → 50k EPS without a rewrite · critical alerts ≤ 30s · parse <5ms p99.
+- **Core:** [`rust-parser/`](https://github.com/Davitushka/thread-sync/tree/master/rust-parser/src) · [`detection-engine-rs/`](https://github.com/Davitushka/thread-sync/blob/master/detection-engine-rs/src/engine.rs) · [`siem-portal/`](https://github.com/Davitushka/thread-sync/tree/master/siem-portal).
+- **Run:** `docker compose -f deploy/docker/docker-compose.yml up -d --build` → [`docs/RUNBOOK.md`](https://github.com/Davitushka/thread-sync/blob/master/docs/RUNBOOK.md).
 
-<br>
-
-#### [thread-sync](https://github.com/Davitushka/thread-sync) — SIEM-Lite
-
-SIEM built from scratch: Rust parser, React SOC portal, ClickHouse, Kafka, Grafana, Docker/K8s.
-
-- **Scale & SLA:** 10k → 50k EPS without a rewrite · critical alerts ≤ 30s · parse &lt;5ms p99 — load harness in [`stress/`](https://github.com/Davitushka/thread-sync/tree/master/stress), Rust benches in [`rust-parser/benches/`](https://github.com/Davitushka/thread-sync/tree/master/rust-parser/benches), architecture in [`docs/ARCHITECTURE.md`](https://github.com/Davitushka/thread-sync/blob/master/docs/ARCHITECTURE.md).
-- **Core code:** [`rust-parser/src/`](https://github.com/Davitushka/thread-sync/tree/master/rust-parser/src) (format detection, normalization, enrichment, PII redaction) · [`detection-engine-rs/src/engine.rs`](https://github.com/Davitushka/thread-sync/blob/master/detection-engine-rs/src/engine.rs) (correlation + Sigma rules) · [`siem-portal/`](https://github.com/Davitushka/thread-sync/tree/master/siem-portal) (analyst UI + BFF).
-- **Run locally:** `docker compose -f deploy/docker/docker-compose.yml up -d --build`, then `curl -s http://localhost:7000/health` — full setup in [`docs/RUNBOOK.md`](https://github.com/Davitushka/thread-sync/blob/master/docs/RUNBOOK.md).
-- **In the story:** chapter [`#systems`](https://davitushka.github.io/#systems) — from "one function" thinking to "a living system".
-
-#### QuanthomVault — security prototype
-
-Encrypted-container prototype split into explicit trust boundaries: **C#** interface (WPF · MVVM · Dokan) → **C++** engine (containers · crypto · FFI) → **Rust** enclave (X25519 + ML-KEM-1024 · zeroize). The first working contour — virtual disk plus end-to-end test — was built in a single day.
-
-- **In the story:** chapter [`#vault`](https://davitushka.github.io/#vault) with the first-day commit timeline.
-
-#### Хару — the project that didn't end
-
-Telegram + LLM character that grew from messages and simple memory into **memory → soul → life → body**: engrams & LTM with night consolidation, drives & willpower, schedule and needs between messages, and an isolated virtual room with vision and her own actions.
-
-- **Public slice:** [tg-company-share](https://github.com/Davitushka/tg-company-share) — sliced soul + memory (Bun / TypeScript).
-- **In the story:** chapter [`#haru`](https://davitushka.github.io/#haru) — the release timeline v1.0.0 → v1.3.0 → now.
-
-#### Protonoro Timer
-
-Full-stack productivity app at **[Protonoro](https://protonoro.com/)** — commercial, source is private.
-
-<br>
+🇷🇺 *SIEM с нуля: Rust-парсер, React SOC-портал, ClickHouse, Kafka, Grafana. 10k → 50k EPS без переписи, алерты ≤ 30 сек, парсинг <5ms p99.* Story chapter: [`#systems`](https://davitushka.github.io/#systems).
 
 ```mermaid
 flowchart LR
@@ -111,34 +59,65 @@ flowchart LR
   clickhouse --> grafana[Grafana]
 ```
 
-</details>
+## 03 · QuanthomVault / границы доверия
 
-<details>
-<summary><b>📊 Stats and activity</b></summary>
+Encrypted-container prototype split into three trust boundaries: **C#** UI (WPF · MVVM · Dokan) → **C++** engine (containers · crypto · FFI) → **Rust** enclave (X25519 + ML-KEM-1024 · zeroize). The first working contour — virtual disk + e2e test — in one day.
 
-<br>
+🇷🇺 *Прототип шифрованного контейнера из трёх границ доверия: C# интерфейс → C++ движок → Rust анклав. Первый контур — виртуальный диск и e2e-тест — за один день.* Story chapter: [`#vault`](https://davitushka.github.io/#vault).
+
+## 04 · stack / стек
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Davitushka&show_icons=true&theme=tokyonight&hide_border=false&border_color=7c3aed&icon_color=7c3aed&title_color=7c3aed&text_color=c9d1d9&bg_color=0d1117" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Davitushka&layout=compact&theme=tokyonight&hide_border=false&border_color=7c3aed&title_color=7c3aed&text_color=c9d1d9&bg_color=0d1117&langs_count=8" alt="Top languages" />
-
-<br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Davitushka&theme=tokyo-night&hide_border=true&color=7c3aed&line=7c3aed&point=ffffff&area=true" alt="Contribution graph" />
+<img src="https://skillicons.dev/icons?i=rust,cpp,typescript,react,dotnet,python,docker,kubernetes,postgres,redis,kafka,grafana,prometheus,bash,powershell,vite,tauri&perline=8" alt="Tech stack icons" />
 
 </div>
 
-</details>
+## 05 · stats / статистика
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Davitushka&show_icons=true&bg_color=0d1117&title_color=a7ff83&text_color=e7e8e5&icon_color=a7ff83&border_color=363a3e" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Davitushka&show_icons=true&bg_color=ecebe5&title_color=157f3d&text_color=111318&icon_color=157f3d&border_color=c9c7bd" width="440" alt="GitHub stats" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Davitushka&layout=compact&bg_color=0d1117&title_color=a7ff83&text_color=e7e8e5&border_color=363a3e&langs_count=8" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Davitushka&layout=compact&bg_color=ecebe5&title_color=157f3d&text_color=111318&border_color=c9c7bd&langs_count=8" width="360" alt="Top languages" />
+</picture>
+
+<p><em>numbers don't tell the story — <a href="https://davitushka.github.io/">the story tells the story</a> / цифры не рассказывают историю — история рассказывает</em></p>
+
+</div>
+
+## 06 · activity / свежие коммиты
+
+<!--START_SECTION:activity-->
+- `9fe585f` — [Davitushka](https://github.com/Davitushka/Davitushka) · Merge pull request #3 from Davitushka/arena/3bd46ce9-davitushka
+- `50e5144` — [Davitushka](https://github.com/Davitushka/Davitushka) · Merge pull request #2 from Davitushka/arena/a6a0f4fa-davitushka
+- `925ae84` — [Davitushka.github.io](https://github.com/Davitushka/Davitushka.github.io) · Merge pull request #9 from Davitushka/arena/84a444d7-davitushka-github-i
+- `f33e55f` — [Davitushka.github.io](https://github.com/Davitushka/Davitushka.github.io) · Merge pull request #8 from Davitushka/arena/84a444d7-davitushka-github-i
+- `7579126` — [Davitushka.github.io](https://github.com/Davitushka/Davitushka.github.io) · Merge pull request #7 from Davitushka/arena/84a444d7-davitushka-github-i
+<!--END_SECTION:activity-->
+
+---
+
+## 09 · письмо / letter
+
+`to: Neko` · `from: you` · `subject: продолжай`
+
+If you want to talk about systems, characters or where all this is going — write.
+
+🇷🇺 *Хочешь поговорить о системах, персонажах или о том, куда всё это движется, — пиши.*
+
+📧 [aid128638caides@gmail.com](mailto:aid128638caides@gmail.com) · `open to` backend · real-time · observability / открыт к интересным задачам
 
 ---
 
 <div align="center">
 
-**Open to backend, real-time & observability work — collaboration welcome**
+`commit: next` · `author: Neko` · `status: in progress_`
 
-<br>
-
-📫 **Senri** · [protonoro.com](https://protonoro.com/) · [aid128638caides@gmail.com](mailto:aid128638caides@gmail.com)
+**История продолжается. / The story continues.**
 
 </div>
