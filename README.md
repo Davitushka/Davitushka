@@ -93,11 +93,11 @@ Encrypted-container prototype split into three trust boundaries: **C#** UI (WPF 
 ## 06 · activity / свежие коммиты
 
 <!--START_SECTION:activity-->
+- `936b9ac` — [Davitushka](https://github.com/Davitushka/Davitushka) · Merge pull request #4 from Davitushka/arena/14a45809-davitushka
 - `9fe585f` — [Davitushka](https://github.com/Davitushka/Davitushka) · Merge pull request #3 from Davitushka/arena/3bd46ce9-davitushka
 - `50e5144` — [Davitushka](https://github.com/Davitushka/Davitushka) · Merge pull request #2 from Davitushka/arena/a6a0f4fa-davitushka
 - `925ae84` — [Davitushka.github.io](https://github.com/Davitushka/Davitushka.github.io) · Merge pull request #9 from Davitushka/arena/84a444d7-davitushka-github-i
 - `f33e55f` — [Davitushka.github.io](https://github.com/Davitushka/Davitushka.github.io) · Merge pull request #8 from Davitushka/arena/84a444d7-davitushka-github-i
-- `7579126` — [Davitushka.github.io](https://github.com/Davitushka/Davitushka.github.io) · Merge pull request #7 from Davitushka/arena/84a444d7-davitushka-github-i
 <!--END_SECTION:activity-->
 
 ---
