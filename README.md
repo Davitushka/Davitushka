@@ -7,13 +7,11 @@
 <br>
 
 <a href="https://davitushka.github.io/"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20Live%20Portfolio-davitushka.github.io-7c3aed?style=for-the-badge&labelColor=000000" alt="Live Portfolio" /></a>
-<a href="https://davitushka.github.io/#playground"><img src="https://img.shields.io/badge/Live%20log%20parser-demo-22d3ee?style=for-the-badge&labelColor=000000" alt="Log parser demo" /></a>
+<a href="https://github.com/Davitushka/thread-sync"><img src="https://img.shields.io/badge/SIEM-thread--sync-22d3ee?style=for-the-badge&labelColor=000000&logo=rust" alt="thread-sync SIEM" /></a>
 
-<br><br>
+<br>
 
-<img src="https://komarev.com/ghpvc/?username=Davitushka&label=Profile%20views&color=7c3aed&style=for-the-badge" alt="Profile views" />
-<img src="https://img.shields.io/github/commit-activity/m/Davitushka?color=7c3aed&label=Commits%20this%20month&style=for-the-badge&logo=git" alt="Commits this month" />
-<img src="https://img.shields.io/badge/Public%20repos-2-7c3aed?style=for-the-badge&logo=github" alt="Public repos" />
+<a href="https://github.com/Davitushka?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FDavitushka&query=%24.public_repos&label=Public%20repos&color=7c3aed&style=for-the-badge&logo=github" alt="Public repos" /></a>
 
 </div>
 
@@ -27,13 +25,7 @@
 
 🚀 Focus: **Rust** parsers · **React** portals · **.NET** services · **ClickHouse** / **Kafka** data planes.
 
-🔨 **[thread-sync](https://github.com/Davitushka/thread-sync)** — my open-source SIEM (code on GitHub, portfolio modal has **tabbed code snippets** from the repo).
-
-⏱ **[Protonoro Timer](https://protonoro.com/)** — productivity app I build (commercial, source is private).
-
-🧪 **[Live portfolio](https://davitushka.github.io/)** — RU/EN site with **interactive SIEM pipeline map** and live log parser demo.
-
-📫 **protonoro.com** · **aid128638caides@gmail.com**
+🧪 **[Live portfolio](https://davitushka.github.io/)** — RU/EN site with an interactive SIEM pipeline map and a live log parser demo ([`#playground`](https://davitushka.github.io/#playground)).
 
 <details>
 <summary><b>🇷🇺 Обо мне (RU)</b></summary>
@@ -46,11 +38,11 @@
 
 🚀 Стек: **Rust** · **React** · **.NET** · **ClickHouse** / **Kafka**.
 
-🔨 **[thread-sync](https://github.com/Davitushka/thread-sync)** — моя open-source SIEM, в модалке на портфолио — **вкладки с кодом** из репозитория.
+🔨 **[thread-sync](https://github.com/Davitushka/thread-sync)** — моя open-source SIEM: Rust-парсер, React SOC-портал, ClickHouse, Kafka, Grafana.
 
 ⏱ **[Protonoro Timer](https://protonoro.com/)** — таймер продуктивности (коммерческий, исходники закрыты).
 
-🧪 **[Портфолио](https://davitushka.github.io/)** — RU/EN, **интерактивная карта SIEM-пайплайна** и live-демо парсера логов.
+🧪 **[Портфолио](https://davitushka.github.io/)** — RU/EN, интерактивная карта SIEM-пайплайна и live-демо парсера логов.
 
 </details>
 
@@ -65,7 +57,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=rust,typescript,react,dotnet,python,docker,kubernetes,postgres,redis,kafka,grafana,prometheus,bash,powershell,vite,tauri&perline=8" alt="Tech stack icons" />
+<img src="https://skillicons.dev/icons?i=rust,typescript,react,dotnet,python,kotlin,docker,kubernetes,postgres,redis,kafka,grafana,prometheus,bash,powershell,vite,tauri&perline=8" alt="Tech stack icons" />
 
 </div>
 
@@ -76,17 +68,23 @@
 
 <br>
 
-#### [thread-sync](https://github.com/Davitushka/thread-sync)
+#### [thread-sync](https://github.com/Davitushka/thread-sync) — SIEM-Lite
 
-SIEM I built from scratch — Rust parser, React SOC portal, ClickHouse, Kafka, Grafana, Docker/K8s.
+SIEM built from scratch: Rust parser, React SOC portal, ClickHouse, Kafka, Grafana, Docker/K8s.
 
-- 10k → 50k EPS · alerts ≤ 30s · parse &lt;5ms p99
-- Portfolio: click card → **tabbed code preview** (`detect_format`, `parse`, `handle_parse`)
-- About tab: **interactive pipeline map** — click nodes to see what each layer does
+- **Scale & SLA:** 10k → 50k EPS without a rewrite · critical alerts ≤ 30s · parse &lt;5ms p99 — load harness in [`stress/`](https://github.com/Davitushka/thread-sync/tree/master/stress), Rust benches in [`rust-parser/benches/`](https://github.com/Davitushka/thread-sync/tree/master/rust-parser/benches), architecture in [`docs/ARCHITECTURE.md`](https://github.com/Davitushka/thread-sync/blob/master/docs/ARCHITECTURE.md).
+- **Core code:** [`rust-parser/src/`](https://github.com/Davitushka/thread-sync/tree/master/rust-parser/src) (format detection, normalization, enrichment, PII redaction) · [`detection-engine-rs/src/engine.rs`](https://github.com/Davitushka/thread-sync/blob/master/detection-engine-rs/src/engine.rs) (correlation + Sigma rules) · [`siem-portal/`](https://github.com/Davitushka/thread-sync/tree/master/siem-portal) (analyst UI + BFF).
+- **Run locally:** `docker compose -f deploy/docker/docker-compose.yml up -d --build`, then `curl -s http://localhost:7000/health` — full setup in [`docs/RUNBOOK.md`](https://github.com/Davitushka/thread-sync/blob/master/docs/RUNBOOK.md).
+- **Portfolio:** click a card → **tabbed code preview** (`detect_format`, `parse`, `handle_parse`); About tab → **interactive pipeline map** (click nodes to see what each layer does).
 
 #### Protonoro Timer
 
 Full-stack productivity app at **[Protonoro](https://protonoro.com/)** — commercial, source is private.
+
+#### Other public projects
+
+- **[planer-android](https://github.com/Davitushka/planer-android)** — Kotlin task & notes planner for Android.
+- **[tg-company-share](https://github.com/Davitushka/tg-company-share)** — minimal Telegram + LLM character with sliced soul and memory (demo share).
 
 <br>
 
@@ -94,10 +92,12 @@ Full-stack productivity app at **[Protonoro](https://protonoro.com/)** — comme
 flowchart LR
   apps[Apps] --> vector[Vector]
   vector --> kafka[Kafka]
-  kafka --> parser[Rust_parser]
+  kafka --> parser["Rust parser"]
   parser --> clickhouse[ClickHouse]
   parser --> detection[Detection]
-  clickhouse --> portal[Portal]
+  detection --> alerting["Alertmanager / Cases"]
+  detection --> portal["SOC portal"]
+  clickhouse --> portal
   clickhouse --> grafana[Grafana]
 ```
 
@@ -115,10 +115,6 @@ flowchart LR
 
 <br>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Davitushka&theme=tokyonight&hide_border=false&border=7c3aed&ring=7c3aed&fire=7c3aed&currStreakLabel=7c3aed&sideLabels=7c3aed&dates=7c3aed&sideNums=ffffff" alt="GitHub streak" />
-
-<br>
-
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Davitushka&theme=tokyo-night&hide_border=true&color=7c3aed&line=7c3aed&point=ffffff&area=true" alt="Contribution graph" />
 
 </div>
@@ -129,13 +125,10 @@ flowchart LR
 
 <div align="center">
 
-**Thanks for stopping by — open to collaboration**
+**Open to backend, real-time & observability work — collaboration welcome**
 
 <br>
 
-<a href="https://davitushka.github.io/"><img src="https://img.shields.io/badge/Portfolio-davitushka.github.io-7c3aed?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=000000" alt="Portfolio"></a>
-<a href="https://davitushka.github.io/#playground"><img src="https://img.shields.io/badge/Log%20parser-demo-22d3ee?style=for-the-badge&labelColor=000000" alt="Demo"></a>
-<a href="https://protonoro.com/"><img src="https://img.shields.io/badge/Website-protonoro.com-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=000000" alt="Website"></a>
-<a href="mailto:aid128638caides@gmail.com"><img src="https://img.shields.io/badge/Email-me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+📫 **Senri** · [protonoro.com](https://protonoro.com/) · [aid128638caides@gmail.com](mailto:aid128638caides@gmail.com)
 
 </div>
