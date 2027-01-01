@@ -6,7 +6,7 @@
 
 <br>
 
-<a href="https://davitushka.github.io/"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20Live%20Portfolio-first%20commit%3A%20%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F%20Neko-7c3aed?style=for-the-badge&labelColor=000000" alt="Live Portfolio — first commit: история Neko" /></a>
+<a href="https://davitushka.github.io/"><img src="https://img.shields.io/badge/%F0%9F%93%96%20first%20commit-%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F%20Neko-7c3aed?style=for-the-badge&labelColor=000000" alt="first commit: история Neko" /></a>
 <a href="https://github.com/Davitushka/thread-sync"><img src="https://img.shields.io/badge/SIEM-thread--sync-22d3ee?style=for-the-badge&labelColor=000000&logo=rust" alt="thread-sync SIEM" /></a>
 
 <br>
@@ -25,7 +25,7 @@
 
 🚀 Focus: **Rust** parsers · **.NET** services · **React** portals · **Kafka** / **ClickHouse** data planes.
 
-📖 **[Live portfolio](https://davitushka.github.io/)** — rebuilt as **«first commit»**: an interactive story of my path, from the first lost line of code in 2015 to SIEM, cryptography and **Хару**. Jump in: [`#systems`](https://davitushka.github.io/#systems) · [`#vault`](https://davitushka.github.io/#vault) · [`#haru`](https://davitushka.github.io/#haru).
+📖 **[first commit: история Neko](https://davitushka.github.io/)** — my site is now an interactive story, not a portfolio: from the first lost line of code in 2015 to SIEM, cryptography and **Хару**. Jump in: [`#systems`](https://davitushka.github.io/#systems) · [`#vault`](https://davitushka.github.io/#vault) · [`#haru`](https://davitushka.github.io/#haru).
 
 <details>
 <summary><b>🇷🇺 Обо мне (RU)</b></summary>
@@ -38,7 +38,7 @@
 
 🚀 Стек: **Rust** · **.NET** · **React** · **Kafka** / **ClickHouse**.
 
-📖 **[Портфолио](https://davitushka.github.io/)** — «first commit: история Neko»: интерактивная история от первой строки кода в 2015 до больших систем и Хару. Без фреймворков, сборщика и внешних CDN.
+📖 **[first commit: история Neko](https://davitushka.github.io/)** — интерактивная история: от первой строки кода в 2015 до больших систем и Хару. Без фреймворков, сборщика и внешних CDN.
 
 🔨 **[thread-sync](https://github.com/Davitushka/thread-sync)** — SIEM-Lite: Rust-парсер, React SOC-портал, ClickHouse, Kafka, Grafana.
 
@@ -50,7 +50,7 @@
 
 ---
 
-> Sections below work like tabs — click to expand. Full experience: **[live portfolio](https://davitushka.github.io/)** — «first commit: история Neko».
+> Sections below work like tabs — click to expand. Full experience: **[first commit: история Neko](https://davitushka.github.io/)**.
 
 <details open>
 <summary><b>🛠 Technology stack</b></summary>
@@ -77,20 +77,20 @@ SIEM built from scratch: Rust parser, React SOC portal, ClickHouse, Kafka, Grafa
 - **Scale & SLA:** 10k → 50k EPS without a rewrite · critical alerts ≤ 30s · parse &lt;5ms p99 — load harness in [`stress/`](https://github.com/Davitushka/thread-sync/tree/master/stress), Rust benches in [`rust-parser/benches/`](https://github.com/Davitushka/thread-sync/tree/master/rust-parser/benches), architecture in [`docs/ARCHITECTURE.md`](https://github.com/Davitushka/thread-sync/blob/master/docs/ARCHITECTURE.md).
 - **Core code:** [`rust-parser/src/`](https://github.com/Davitushka/thread-sync/tree/master/rust-parser/src) (format detection, normalization, enrichment, PII redaction) · [`detection-engine-rs/src/engine.rs`](https://github.com/Davitushka/thread-sync/blob/master/detection-engine-rs/src/engine.rs) (correlation + Sigma rules) · [`siem-portal/`](https://github.com/Davitushka/thread-sync/tree/master/siem-portal) (analyst UI + BFF).
 - **Run locally:** `docker compose -f deploy/docker/docker-compose.yml up -d --build`, then `curl -s http://localhost:7000/health` — full setup in [`docs/RUNBOOK.md`](https://github.com/Davitushka/thread-sync/blob/master/docs/RUNBOOK.md).
-- **In the portfolio story:** chapter [`#systems`](https://davitushka.github.io/#systems) — from "one function" thinking to "a living system".
+- **In the story:** chapter [`#systems`](https://davitushka.github.io/#systems) — from "one function" thinking to "a living system".
 
 #### QuanthomVault — security prototype
 
 Encrypted-container prototype split into explicit trust boundaries: **C#** interface (WPF · MVVM · Dokan) → **C++** engine (containers · crypto · FFI) → **Rust** enclave (X25519 + ML-KEM-1024 · zeroize). The first working contour — virtual disk plus end-to-end test — was built in a single day.
 
-- **In the portfolio story:** chapter [`#vault`](https://davitushka.github.io/#vault) with the first-day commit timeline.
+- **In the story:** chapter [`#vault`](https://davitushka.github.io/#vault) with the first-day commit timeline.
 
 #### Хару — the project that didn't end
 
 Telegram + LLM character that grew from messages and simple memory into **memory → soul → life → body**: engrams & LTM with night consolidation, drives & willpower, schedule and needs between messages, and an isolated virtual room with vision and her own actions.
 
 - **Public slice:** [tg-company-share](https://github.com/Davitushka/tg-company-share) — sliced soul + memory (Bun / TypeScript).
-- **In the portfolio story:** chapter [`#haru`](https://davitushka.github.io/#haru) — the release timeline v1.0.0 → v1.3.0 → now.
+- **In the story:** chapter [`#haru`](https://davitushka.github.io/#haru) — the release timeline v1.0.0 → v1.3.0 → now.
 
 #### Protonoro Timer
 
